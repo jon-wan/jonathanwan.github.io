@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Golden Eagle Model | Jonathan Wan</title>
+  <meta name="description" content="A wind tunnel rig measures how turbulence affects lift on a model of a golden eagle.">
+  <link rel="stylesheet" href="../assets/portfolio/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="../index.html">Jonathan Wan <span>Mechanical Engineering · Cornell</span></a>
+      <nav aria-label="Main">
+        <a href="../index.html#work">Work</a>
+        <a href="../assets/portfolio/Jonathan-Wan-Resume.pdf">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <article>
+      <a class="back" href="../index.html#work">← Selected work</a>
+      <div class="project">
+        <span>Bewley Applied Turbulence Lab · Research</span>
+        <h1>Golden Eagle Model</h1>
+        <p>A wind tunnel rig measures how turbulence affects lift on a model of a golden eagle.</p>
+        <dl class="stats">
+          <div><dt>Role</dt><dd>Undergraduate researcher</dd></div>
+          <div><dt>Data acquisition</dt><dd>Arduino and CoolTerm</dd></div>
+          <div><dt>Analysis</dt><dd>MATLAB</dd></div>
+        </dl>
+      </div>
+      <section class="detail">
+        <h2>Measuring lift in the wind tunnel</h2>
+        <p>I modeled the rig in Inventor, printed adapters, and programmed an Arduino to log force readings. We calibrated the load cell with known weights, then ran three trials each in laminar and turbulent flow at a 10° angle of attack.</p>
+        <p>Our first readings scattered widely. Loose carbon fiber rods let the model sag and vibrate in the tunnel. We rebuilt the connection to the test stand and repeated the trials with the rods secured.</p>
+        <div class="figures">
+          <figure>
+            <a href="../assets/portfolio/tunnel.webp" aria-label="Enlarge image. The test rig inside the wind tunnel.">
+              <img src="../assets/portfolio/tunnel.webp" alt="The test rig inside the wind tunnel." loading="lazy">
+            </a>
+            <figcaption>The test rig inside the wind tunnel.</figcaption>
+          </figure>
+          <figure>
+            <a href="../assets/portfolio/eagle.webp" aria-label="Enlarge image. The load cell, carbon fiber rods, and model adapters.">
+              <img src="../assets/portfolio/eagle.webp" alt="The load cell, carbon fiber rods, and model adapters." loading="lazy">
+            </a>
+            <figcaption>The load cell, carbon fiber rods, and model adapters.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="detail">
+        <h2>Finding the effect of turbulence</h2>
+        <p>I used MATLAB to compare the size and direction of lift fluctuations. A quadratic fit described the root-mean-square fluctuations better than a straight line. A signed measure based on the third central moment showed a shift toward downward force spikes at the highest speeds.</p>
+        <p>Mean lift in turbulent flow was about 77% of the laminar value in our tests. The turbulent airflow was also slower, so we used the measured airspeeds to estimate how much of the difference speed alone could explain. That estimate was 89% of the laminar value.</p>
+        <div class="figures">
+          <figure>
+            <a href="../assets/portfolio/lift.webp" aria-label="Enlarge image. Lift measurements across wind speeds for the tested configurations.">
+              <img src="../assets/portfolio/lift.webp" alt="Lift measurements across wind speeds for the tested configurations." loading="lazy">
+            </a>
+            <figcaption>Root-mean-square lift fluctuations at 10° angle of attack.</figcaption>
+          </figure>
+          <figure>
+            <a href="../assets/portfolio/lift-signed.webp" aria-label="Enlarge signed lift fluctuation plot">
+              <img src="../assets/portfolio/lift-signed.webp" alt="Signed lift fluctuations turn negative at the highest wind speeds." loading="lazy">
+            </a>
+            <figcaption>Signed lift fluctuations across wind speeds, measured using the cube root of the third central moment.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <a class="back" href="../index.html#work">← All projects</a>
+    </article>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <dl>
+        <div><dt>Email</dt><dd><a href="mailto:jw2692@cornell.edu">jw2692@cornell.edu</a></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/jw52/">Jonathan Wan ↗</a></dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/jon-wan">jon-wan ↗</a></dd></div>
+        <div><dt>Resume</dt><dd><a href="../assets/portfolio/Jonathan-Wan-Resume.pdf">View PDF</a></dd></div>
+      </dl>
+    </div>
+  </footer>
+</body>
+</html>

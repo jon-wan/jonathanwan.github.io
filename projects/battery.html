@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Battery Enclosure | Jonathan Wan</title>
+  <meta name="description" content="How track testing shaped the battery enclosure design for Cornell Electric Vehicles.">
+  <link rel="stylesheet" href="../assets/portfolio/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="../index.html">Jonathan Wan <span>Mechanical Engineering · Cornell</span></a>
+      <nav aria-label="Main">
+        <a href="../index.html#work">Work</a>
+        <a href="../assets/portfolio/Jonathan-Wan-Resume.pdf">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <article>
+      <a class="back" href="../index.html#work">← Selected work</a>
+      <div class="project">
+        <span>Cornell Electric Vehicles · Mechanical design</span>
+        <h1>Battery Enclosure</h1>
+        <p>We designed a bulkhead-mounted battery enclosure for UC-25. Two failures during track testing showed how much the design depended on the support beneath the battery.</p>
+        <dl class="stats">
+          <div><dt>Battery weight</dt><dd>Approx. 10.5 lb</dd></div>
+          <div><dt>Sidewalls</dt><dd>3/16 in acrylic</dd></div>
+          <div><dt>Bracket design load</dt><dd>31.6 lbf</dd></div>
+        </dl>
+      </div>
+      <section class="detail">
+        <h2>Supporting the battery</h2>
+        <p>We chose a metal containment tray to carry the battery’s weight. To compare L-bracket designs in Ansys, we fixed the mounting face and applied three times the battery’s weight at a point 3.13 inches from the bulkhead. That model covered the brackets alone. The acrylic joints needed a separate physical test.</p>
+        <div class="figures">
+          <figure>
+            <a href="../assets/portfolio/battery.webp" aria-label="Enlarge image. Inventor model of the enclosure and its mounting points.">
+              <img src="../assets/portfolio/battery.webp" alt="Inventor model of the enclosure and its mounting points." loading="lazy">
+            </a>
+            <figcaption>Inventor model of the enclosure and its mounting points.</figcaption>
+          </figure>
+          <figure>
+            <a href="../assets/portfolio/plate.webp" aria-label="Enlarge image. Top view of the plate and enclosure geometry.">
+              <img src="../assets/portfolio/plate.webp" alt="Top view of the plate and enclosure geometry." loading="lazy">
+            </a>
+            <figcaption>Top view of the plate and enclosure geometry.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="detail">
+        <h2>Access and electronics</h2>
+        <p>We linked the enclosure dimensions to the electrical team’s board layout in CAD so we could adjust the mounting points as the electronics changed. We laser-cut the acrylic panels and bonded the finger joints with epoxy. A draw latch and two hinges gave us access for charging and removal.</p>
+        <div class="figures">
+          <figure>
+            <a href="../assets/portfolio/enclosure.webp" aria-label="Enlarge image. The assembled enclosure with the battery management board and latch.">
+              <img src="../assets/portfolio/enclosure.webp" alt="The assembled enclosure with the battery management board and latch." loading="lazy">
+            </a>
+            <figcaption>The assembled enclosure with the battery management board and latch.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="detail">
+        <h2>What failed during testing</h2>
+        <p>During the first driving test, the front of the box separated from the back panel and the battery dropped to the floor. The team had installed the box without its metal support plate. With the plate in place for a later test, a gap still left the acrylic bottom carrying the load. It cracked at the joints.</p>
+        <p>I’d now check the assembled load path with the battery installed and test the enclosure before the first drive. For UC-26, the team mounted the box directly to the chassis floor with a metal plate underneath. That layout held up at competition.</p>
+      </section>
+      <a class="back" href="../index.html#work">← All projects</a>
+    </article>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <dl>
+        <div><dt>Email</dt><dd><a href="mailto:jw2692@cornell.edu">jw2692@cornell.edu</a></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/jw52/">Jonathan Wan ↗</a></dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/jon-wan">jon-wan ↗</a></dd></div>
+        <div><dt>Resume</dt><dd><a href="../assets/portfolio/Jonathan-Wan-Resume.pdf">View PDF</a></dd></div>
+      </dl>
+    </div>
+  </footer>
+</body>
+</html>

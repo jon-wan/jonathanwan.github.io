@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Autonomous Ackermann Steering | Jonathan Wan</title>
+  <meta name="description" content="I designed a steering linkage that reproduces the vehicle’s turning geometry on an autonomous test rig.">
+  <link rel="stylesheet" href="../assets/portfolio/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="../index.html">Jonathan Wan <span>Mechanical Engineering · Cornell</span></a>
+      <nav aria-label="Main">
+        <a href="../index.html#work">Work</a>
+        <a href="../assets/portfolio/Jonathan-Wan-Resume.pdf">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <article>
+      <a class="back" href="../index.html#work">← Selected work</a>
+      <div class="project">
+        <span>Cornell Electric Vehicles · Steering design</span>
+        <h1>Autonomous Ackermann Steering</h1>
+        <p>I designed a steering linkage for MerCEVes, a scaled test rig that lets us study UC-25’s turns at low speed.</p>
+        <dl class="stats">
+          <div><dt>Ackermann target</dt><dd>98%</dd></div>
+          <div><dt>Resolution target</dt><dd>0.5°</dd></div>
+          <div><dt>Rig wheelbase</dt><dd>660 mm</dd></div>
+        </dl>
+      </div>
+      <section class="detail">
+        <h2>Matching the vehicle’s steering</h2>
+        <p>Scaling UC-25’s 4.5 m turning radius by the ratio of the two wheelbases gave a 2.18 m design radius for MerCEVes. At that radius, the inner wheel has to turn more sharply than the outer wheel to reduce tire scrub.</p>
+        <p>My first layout put the tie rods in the path of the pivots, limiting steering travel. I revised the steering arms and tie rod locations in Inventor. The resulting geometry predicted 25.66° of steering at the inner wheel and 18.56° at the outer wheel.</p>
+        <div class="figures sketches">
+          <figure>
+            <a href="../assets/portfolio/turn-geometry.webp" aria-label="Enlarge image. Hand-drawn turning circles and wheel angles for UC-25 and MerCEVes.">
+              <img src="../assets/portfolio/turn-geometry.webp" alt="Hand-drawn turning circles and wheel angles for UC-25 and MerCEVes." loading="lazy">
+            </a>
+            <figcaption>The geometry sketch compares the full-size vehicle with the 660 mm wheelbase of the test rig.</figcaption>
+          </figure>
+          <figure>
+            <a href="../assets/portfolio/early-linkage.webp" aria-label="Enlarge image. Early CAD layout showing the tie rods and steering arms in a turn.">
+              <img src="../assets/portfolio/early-linkage.webp" alt="Early CAD layout showing the tie rods and steering arms in a turn." loading="lazy">
+            </a>
+            <figcaption>An early linkage layout. The tie rods passed too close to the steering pivots at full lock.</figcaption>
+          </figure>
+        </div>
+        <div class="figures">
+          <figure>
+            <a href="../assets/portfolio/geometry.webp" aria-label="Enlarge image. The steering geometry and wheel paths in Inventor.">
+              <img src="../assets/portfolio/geometry.webp" alt="The steering geometry and wheel paths in Inventor." loading="lazy">
+            </a>
+            <figcaption>The steering geometry and wheel paths in Inventor.</figcaption>
+          </figure>
+          <figure>
+            <a href="../assets/portfolio/rig.webp" aria-label="Enlarge image. The small vehicle used to test autonomous steering.">
+              <img src="../assets/portfolio/rig.webp" alt="The small vehicle used to test autonomous steering." loading="lazy">
+            </a>
+            <figcaption>The small vehicle used to test autonomous steering.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="detail">
+        <h2>Sizing the steering motor and gearing</h2>
+        <p>I loaded the front frame and pulled it with a spring scale to measure how much force it took to start moving. From the 11.5 N reading, I estimated the tire friction and used the steering arm geometry to calculate a required rack force of about 30 N.</p>
+        <div class="figures sketches">
+          <figure>
+            <a href="../assets/portfolio/front-truss.webp" aria-label="Enlarge image. Front frame and wheels of the MerCEVes test rig.">
+              <img src="../assets/portfolio/front-truss.webp" alt="Front frame and wheels of the MerCEVes test rig." loading="lazy">
+            </a>
+            <figcaption>The front frame used for the friction test.</figcaption>
+          </figure>
+          <figure>
+            <a href="../assets/portfolio/rack-force.webp" aria-label="Enlarge image. Hand calculations for steering torque and rack force.">
+              <img src="../assets/portfolio/rack-force.webp" alt="Hand calculations for steering torque and rack force." loading="lazy">
+            </a>
+            <figcaption>I used the measured friction and steering arm dimensions to estimate the force at the rack.</figcaption>
+          </figure>
+        </div>
+        <p>I used that force to select the motor and gearing. With a 6 mm pinion pitch radius, my calculation showed that a 0.40 N·m motor at a 1:1 ratio could deliver about 2.2 times the required rack force before losses.</p>
+        <div class="figures sketches">
+          <figure>
+            <a href="../assets/portfolio/steering-gearing.webp" aria-label="Enlarge the gearing calculation">
+              <img src="../assets/portfolio/steering-gearing.webp" alt="Hand calculation comparing motor torque and pinion radius with the required rack force." loading="lazy">
+            </a>
+            <figcaption>Motor and gear ratio check using the calculated rack force.</figcaption>
+          </figure>
+        </div>
+        <h3>Steering angle feedback</h3>
+        <p>I 3D-printed the rack, tie rods, steering arm adapters, and motor mount for rapid iteration. I designed the feedback linkage to use the potentiometer’s 270° range across the full steering travel.</p>
+        <div class="figures">
+          <figure>
+            <a href="../assets/portfolio/steering.webp" aria-label="Enlarge image. The installed linkage connects the actuator to both front wheels.">
+              <img src="../assets/portfolio/steering.webp" alt="The installed linkage connects the actuator to both front wheels." loading="lazy">
+            </a>
+            <figcaption>The installed linkage connects the actuator to both front wheels.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <a class="back" href="../index.html#work">← All projects</a>
+    </article>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <dl>
+        <div><dt>Email</dt><dd><a href="mailto:jw2692@cornell.edu">jw2692@cornell.edu</a></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/jw52/">Jonathan Wan ↗</a></dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/jon-wan">jon-wan ↗</a></dd></div>
+        <div><dt>Resume</dt><dd><a href="../assets/portfolio/Jonathan-Wan-Resume.pdf">View PDF</a></dd></div>
+      </dl>
+    </div>
+  </footer>
+</body>
+</html>

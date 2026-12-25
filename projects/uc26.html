@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UC-26 Drivetrain &amp; Wheel Hub | Jonathan Wan</title>
+  <meta name="description" content="I led the drivetrain team and designed the coasting wheel hub for Cornell’s 2026 Shell Eco-marathon vehicle.">
+  <link rel="stylesheet" href="../assets/portfolio/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="../index.html">Jonathan Wan <span>Mechanical Engineering · Cornell</span></a>
+      <nav aria-label="Main">
+        <a href="../index.html#work">Work</a>
+        <a href="../assets/portfolio/Jonathan-Wan-Resume.pdf">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <article>
+      <a class="back" href="../index.html#work">← Selected work</a>
+      <div class="project">
+        <span>Cornell Electric Vehicles · Drivetrain lead</span>
+        <h1>UC-26 Drivetrain &amp; Wheel Hub</h1>
+        <p>I led our eight-person drivetrain team, designed the wheel hub assembly, and took responsibility for integrating the complete drivetrain into Cornell’s 2026 Shell Eco-marathon vehicle.</p>
+        <dl class="stats">
+          <div><dt>Efficiency</dt><dd>37.0 mi/kWh</dd></div>
+          <div><dt>Efficiency gain over UC-25</dt><dd>84%</dd></div>
+          <div><dt>Weight saved per wheel</dt><dd>About 12 lb</dd></div>
+        </dl>
+        <nav class="case-nav" aria-label="Case study sections">
+          <a href="#architecture">Drivetrain</a>
+          <a href="#wheel-hub">Wheel hub</a>
+          <a href="#manufacturing">Manufacturing</a>
+          <a href="#analysis">Load analysis</a>
+          <a href="#testing">Testing</a>
+          <a href="#competition">Competition results</a>
+        </nav>
+      </div>
+      <section class="detail" id="architecture">
+        <h2>Choosing the drivetrain</h2>
+        <p>On UC-25, the brake rotors rubbed against the pads even with the brakes released. I traced the alignment problem to two interfaces. The bearings had a slip fit on the driveshaft, and the interference fit at the bearing seats had caused misalignment during pressing. Small errors across the assembly added up at the rotor.</p>
+        <p>My hardest decision was whether to redesign the entire drivetrain. I helped choose a single motor, a planetary gearbox, and bicycle wheels that saved about 12 lb each. The lighter wheels left less room for the hub and supports. They also meant I had to understand how the spokes carried load and how much tension each needed to stay taut.</p>
+        <p>I worked with the designers of the other components to check how their parts fit together. I owned the wheel hub from design through assembly and coordinated the installation of the full drivetrain.</p>
+        <div class="figures">
+          <figure>
+            <a href="../assets/portfolio/uc26-assembly.webp" aria-label="Enlarge the assembled drivetrain">
+              <img src="../assets/portfolio/uc26-assembly.webp" alt="CAD view of the motor, planetary gearbox, driveshaft and rear wheel assembled together.">
+            </a>
+            <figcaption>UC-26 drive-side assembly. The motor and planetary gearbox drive the rear wheel through a keyed shaft.</figcaption>
+          </figure>
+          <figure>
+            <a href="../assets/portfolio/drivetrain.webp" aria-label="Enlarge image. Exploded view of the motor, gearbox, driveshaft, and wheel.">
+              <img src="../assets/portfolio/drivetrain.webp" alt="Exploded view of the motor, gearbox, driveshaft, and wheel." loading="lazy">
+            </a>
+            <figcaption>Preliminary Design Review (PDR). This exploded view shows how the motor, gearbox, driveshaft, and wheel fit together before the final design revisions.</figcaption>
+          </figure>
+          <figure>
+            <a href="../assets/portfolio/motor.webp" aria-label="Enlarge image. The motor and gearbox installed in the chassis.">
+              <img src="../assets/portfolio/motor.webp" alt="The motor and gearbox installed in the chassis." loading="lazy">
+            </a>
+            <figcaption>The motor and gearbox installed in the chassis.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="detail" id="wheel-hub">
+        <h2>Designing the coasting wheel hub</h2>
+        <h3>Previous design</h3>
+        <p>My first concept used an adapter to connect the driveshaft to the stock bicycle hub. Keeping the stock hub simplified fabrication, but the adapter crowded the wheel well. Removing the wheel would have meant taking out nine bolts, a castle nut, and a cotter pin.</p>
+        <div class="figures sketches">
+          <figure>
+            <a href="../assets/portfolio/hub-section.webp" aria-label="Enlarge image. Annotated cross-section of the early adapter concept.">
+              <img src="../assets/portfolio/hub-section.webp" alt="Annotated cross-section of the early adapter concept." loading="lazy">
+            </a>
+            <figcaption>Early concept. The adapter connected the driveshaft assembly to the stock bicycle hub.</figcaption>
+          </figure>
+          <figure>
+            <a href="../assets/portfolio/hub-sketch.webp" aria-label="Enlarge the hand sketch of the axle and hub">
+              <img src="../assets/portfolio/hub-sketch.webp" alt="Pen sketch of the axle and wheel-side hub interface." loading="lazy">
+            </a>
+            <figcaption>Hand sketch of the axle and wheel-side interface for the original adapter design.</figcaption>
+          </figure>
+        </div>
+        <h3>Chosen architecture</h3>
+        <p>I replaced the stock hub and adapter with a custom hub that fits the drive and brake interfaces into less space. We could remove the wheel by pulling the cotter pin and undoing a single castle nut. The tradeoff was more machining and tighter tolerances, especially for the bearing seats and internal keyway.</p>
+        <p>I sized the hub around two one-way sprag bearings. They transmit torque when the motor drives the wheel and let the wheel coast faster than the shaft. A close slip fit on the keyed shaft let us slide the hub off for service.</p>
+        <div class="figures">
+          <figure>
+            <a href="../assets/portfolio/hub-cad-section.webp" aria-label="Enlarge the custom hub cross-section">
+              <img src="../assets/portfolio/hub-cad-section.webp" alt="CAD cross-section showing the driveshaft passing through two one-way bearings in the custom hub." loading="lazy">
+            </a>
+            <figcaption>Custom hub at the critical design review. The two one-way bearings, shown in green, fit inside the hub body.</figcaption>
+          </figure>
+          <figure>
+            <a href="../assets/portfolio/bearing.webp" aria-label="Enlarge the machined wheel hub">
+              <img src="../assets/portfolio/bearing.webp" alt="The machined hub during bearing installation." loading="lazy">
+            </a>
+            <figcaption>The machined hub during bearing installation.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="detail" id="manufacturing">
+        <h2>Designing for manufacture</h2>
+        <h3>Sizing the bearing press fit</h3>
+        <p>To avoid repeating UC-25’s alignment issues, I wrote a MATLAB script to size the interference between the bearing outer race and the hub bore. I first calculated the contact pressure needed to transmit the design torque. Then I used the press-fit equation from Shigley’s Mechanical Engineering Design to translate that pressure into an interference dimension, accounting for the geometry and stiffness of both parts.</p>
+        <h3>Machining the internal keyway</h3>
+        <p>My first hub used a stepped bore. The shoulders located the bearings, but the narrower center section limited how far a broaching bar could travel when cutting the internal keyway.</p>
+        <p>After speaking with two manufacturing companies, I replaced the shoulders with internal retaining rings. A straight bore gave the broach a clear path through the hub. The rings seat in machined grooves and locate the bearings axially. That meant adding grooves and checking their spacing, but it made the keyway easier to cut.</p>
+        <div class="figures">
+          <figure>
+            <a href="../assets/portfolio/stepped-bore.webp" aria-label="Enlarge the stepped bore cross-section">
+              <img src="../assets/portfolio/stepped-bore.webp" alt="Earlier hub cross-section with a narrower bore between the two bearing seats." loading="lazy">
+            </a>
+            <figcaption>October design review. The bore steps down between the bearing seats.</figcaption>
+          </figure>
+          <figure>
+            <a href="../assets/portfolio/hub.webp" aria-label="Enlarge the retaining ring cutaway">
+              <img src="../assets/portfolio/hub.webp" alt="Revised hub cutaway showing the internal retaining rings next to the bearings." loading="lazy">
+            </a>
+            <figcaption>November design review. Internal retaining rings replace the shoulders in the bore.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="detail" id="analysis">
+        <h2>Checking the load path</h2>
+        <dl class="stats">
+          <div><dt>Hub material</dt><dd>6061-T6 aluminum</dd></div>
+          <div><dt>Radial load</dt><dd>2.57 kN</dd></div>
+          <div><dt>Axial load</dt><dd>252 N</dd></div>
+        </dl>
+        <p>I calculated the loads from braking, cornering, and bumps, then used Ansys to evaluate the hub body and rotor mount. Under those static load cases, the hub had a safety factor above 1.5 against yielding.</p>
+        <p>For the spokes, I modeled each one as a 3D vector in MATLAB. The model distributed the load according to each spoke’s vertical component and gave a minimum pretension of about 250 N. I checked the selected 12-gauge steel spokes at 1 kN. The predicted stress of 148 MPa gave a yield safety factor of 1.35. The model assumed axial loading and omitted the bends and threads.</p>
+        <div class="figures sketches">
+          <figure>
+            <a href="../assets/portfolio/spoke-loads.webp" aria-label="Enlarge image. Hand-drawn wheel and hub free-body diagrams with force arrows.">
+              <img src="../assets/portfolio/spoke-loads.webp" alt="Hand-drawn wheel and hub free-body diagrams with force arrows." loading="lazy">
+            </a>
+            <figcaption>The free-body diagrams trace the 252 N cornering load and the reaction forces at the hub flanges.</figcaption>
+          </figure>
+          <figure>
+            <a href="../assets/portfolio/spoke-layout.webp" aria-label="Enlarge image. Color-coded spoke paths from the hub to the rim.">
+              <img src="../assets/portfolio/spoke-layout.webp" alt="Color-coded spoke paths from the hub to the rim." loading="lazy">
+            </a>
+            <figcaption>The spoke layout from the final design review. Green and blue distinguish the two sides of the hub.</figcaption>
+          </figure>
+        </div>
+        <div class="figures">
+          <figure>
+            <a href="../assets/portfolio/stress.webp" aria-label="Enlarge image. Finite element analysis of the hub body.">
+              <img src="../assets/portfolio/stress.webp" alt="Finite element analysis of the hub body." loading="lazy">
+            </a>
+            <figcaption>Finite element analysis of the hub body.</figcaption>
+          </figure>
+          <figure>
+            <a href="../assets/portfolio/rotor.webp" aria-label="Enlarge image. Stress distribution around the brake rotor mounting points.">
+              <img src="../assets/portfolio/rotor.webp" alt="Stress distribution around the brake rotor mounting points." loading="lazy">
+            </a>
+            <figcaption>Stress distribution around the brake rotor mounting points.</figcaption>
+          </figure>
+        </div>
+        <h3>Limits of the Ansys model</h3>
+        <p><strong>Fatigue life.</strong> I checked peak stresses under static loads. As the wheel rotates, a point on the hub sees a changing load even during steady driving. I would track the stress range over a revolution and through braking and cornering events, then use 6061-T6 stress–life data to estimate how many cycles the hub could withstand.</p>
+        <p><strong>Bearing press fit.</strong> My interference calculation estimated the fit needed to transmit torque. To capture the stress already in the hub before the car moves, I would model contact between the bearing outer race and the bore. I would resolve the interference in a first load step, then apply the driving loads with that initial stress carried forward.</p>
+        <p><strong>Vehicle load assumptions.</strong> The full-car model used conservative assumptions to bound the loads at the wheel. That made it hard to tell how much material the hub needed and how much margin came from the assumptions. I would vary the inputs one at a time and compare the predicted wheel loads with measurements from track testing before removing material.</p>
+      </section>
+      <section class="detail" id="testing">
+        <h2>Getting the motor aligned</h2>
+        <p>The motor was sensitive to small variations in how we assembled the mount. I traced the misalignment through the tolerance stack and added locating features to make the motor position repeatable. We checked the wheel on an alignment stand before the first drive.</p>
+        <div class="figures">
+          <figure>
+            <a href="../assets/portfolio/alignment.webp" aria-label="Enlarge image. Checking the wheel on the alignment stand.">
+              <img src="../assets/portfolio/alignment.webp" alt="Checking the wheel on the alignment stand." loading="lazy">
+            </a>
+            <figcaption>Checking the wheel on the alignment stand.</figcaption>
+          </figure>
+          <figure>
+            <a href="../assets/portfolio/testing.webp" aria-label="Enlarge image. The first ground test with a driver in the vehicle.">
+              <img src="../assets/portfolio/testing.webp" alt="The first ground test with a driver in the vehicle." loading="lazy">
+            </a>
+            <figcaption>The first ground test with a driver in the vehicle.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="detail">
+        <h2>Testing the vehicle</h2>
+        <p>We tested the unloaded motor, ran a drop test, and drove the car in Cornell’s B Lot before competition.</p>
+      </section>
+      <section class="detail" id="competition">
+        <h2>Shell Eco-marathon results</h2>
+        <p>UC-26 finished sixth in the Urban Concept battery-electric class at Shell Eco-marathon Americas. On our sixth attempt, we recorded our best run at 36.98 mi/kWh. That gave us about 84% more distance per kilowatt-hour than UC-25.</p>
+        <dl class="stats">
+          <div><dt>UC-25 best run</dt><dd>20.05 mi/kWh</dd></div>
+          <div><dt>UC-26 best run</dt><dd>36.98 mi/kWh</dd></div>
+          <div><dt>2026 finish</dt><dd>6th in class</dd></div>
+        </dl>
+        <p>Two changes stood out to me. Better rotor alignment reduced the drag we had seen on UC-25, so the car could coast with less resistance. The lighter wheels also reduced the energy needed to accelerate. The competition runs measured the combined effect of the redesign, so we couldn’t isolate the gain from each change.</p>
+        <p><a href="https://results.sem-app.com/app/sem_2025_us/team/US0019002">2025 results</a> · <a href="https://results.sem-app.com/app/sem_2026_us/team/US0019002">2026 results</a></p>
+      </section>
+      <a class="back" href="../index.html#work">← All projects</a>
+    </article>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <dl>
+        <div><dt>Email</dt><dd><a href="mailto:jw2692@cornell.edu">jw2692@cornell.edu</a></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/jw52/">Jonathan Wan ↗</a></dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/jon-wan">jon-wan ↗</a></dd></div>
+        <div><dt>Resume</dt><dd><a href="../assets/portfolio/Jonathan-Wan-Resume.pdf">View PDF</a></dd></div>
+      </dl>
+    </div>
+  </footer>
+</body>
+</html>
