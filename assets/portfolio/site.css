@@ -130,6 +130,10 @@ figure:only-child, #architecture figure:first-child { grid-column: 1/-1; }
 }
 figure a { display: block; cursor: zoom-in; }
 figure img { display: block; width: 100%; height: clamp(260px, 35vw, 420px); object-fit: contain; background: #e5e8e6; }
+figure video { display: block; width: 100%; aspect-ratio: 4/3; background: #161b20; }
+#testing .figures { align-items: start; }
+#testing figure img { height: auto; aspect-ratio: 4/3; }
+#competition figure img { height: auto; max-height: 580px; }
 figcaption { margin-top: 9px; }
 @media (max-width: 1000px) {
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }

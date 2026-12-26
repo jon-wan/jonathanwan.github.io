@@ -44,7 +44,8 @@
         <h2>Choosing the drivetrain</h2>
         <p>On UC-25, the brake rotors rubbed against the pads even with the brakes released. I traced the alignment problem to two interfaces. The bearings had a slip fit on the driveshaft, and the interference fit at the bearing seats had caused misalignment during pressing. Small errors across the assembly added up at the rotor.</p>
         <p>My hardest decision was whether to redesign the entire drivetrain. I helped choose a single motor, a planetary gearbox, and bicycle wheels that saved about 12 lb each. The lighter wheels left less room for the hub and supports. They also meant I had to understand how the spokes carried load and how much tension each needed to stay taut.</p>
-        <p>I worked with the designers of the other components to check how their parts fit together. I owned the wheel hub from design through assembly and coordinated the installation of the full drivetrain.</p>
+        <h3>Setting the clearance between the caliper and spokes</h3>
+        <p>I worked with the suspension and drivetrain designers to decide how much clearance to leave between the brake caliper and the spokes. We needed enough room for the wheel to turn without contact. Keeping that gap small let us fit the assembly into a narrower space, shorten the driveshaft, and leave more room for the suspension.</p>
         <div class="figures">
           <figure>
             <a href="../assets/portfolio/uc26-assembly.webp" aria-label="Enlarge the assembled drivetrain">
@@ -149,6 +150,20 @@
         </div>
         <div class="figures">
           <figure>
+            <a href="../assets/portfolio/hub-lacing.webp" aria-label="Enlarge the hub during spoke installation">
+              <img src="../assets/portfolio/hub-lacing.webp" alt="The machined hub with spokes threaded through its flanges." loading="lazy">
+            </a>
+            <figcaption>Starting the spoke pattern at the hub flanges.</figcaption>
+          </figure>
+          <figure>
+            <a href="../assets/portfolio/spoke-assembly.webp" aria-label="Enlarge the wheel during assembly">
+              <img src="../assets/portfolio/spoke-assembly.webp" alt="The hub centered inside the rim with red tape marking groups of spokes." loading="lazy">
+            </a>
+            <figcaption>Lacing the custom hub into the bicycle rim.</figcaption>
+          </figure>
+        </div>
+        <div class="figures">
+          <figure>
             <a href="../assets/portfolio/stress.webp" aria-label="Enlarge image. Finite element analysis of the hub body.">
               <img src="../assets/portfolio/stress.webp" alt="Finite element analysis of the hub body." loading="lazy">
             </a>
@@ -167,29 +182,54 @@
         <p><strong>Vehicle load assumptions.</strong> The full-car model used conservative assumptions to bound the loads at the wheel. That made it hard to tell how much material the hub needed and how much margin came from the assumptions. I would vary the inputs one at a time and compare the predicted wheel loads with measurements from track testing before removing material.</p>
       </section>
       <section class="detail" id="testing">
-        <h2>Getting the motor aligned</h2>
-        <p>The motor was sensitive to small variations in how we assembled the mount. I traced the misalignment through the tolerance stack and added locating features to make the motor position repeatable. We checked the wheel on an alignment stand before the first drive.</p>
+        <h2>Testing the assembled drivetrain</h2>
+        <h3>Checking rotor drag</h3>
+        <p>We spun the wheel and watched how quickly it slowed after we cut power. A faster drop in angular speed could indicate drag, but the coast-down test alone couldn’t tell us where it came from. We placed a camera inside the wheel well and used the vehicle body as a fixed reference to see whether the rotor moved toward the brake pads as it turned.</p>
         <div class="figures">
           <figure>
-            <a href="../assets/portfolio/alignment.webp" aria-label="Enlarge image. Checking the wheel on the alignment stand.">
-              <img src="../assets/portfolio/alignment.webp" alt="Checking the wheel on the alignment stand." loading="lazy">
+            <a href="../assets/portfolio/wheel-stand.webp" aria-label="Enlarge the wheel alignment stand">
+              <img src="../assets/portfolio/wheel-stand.webp" alt="The assembled wheel on a stand with a dial indicator next to the rim." loading="lazy">
             </a>
-            <figcaption>Checking the wheel on the alignment stand.</figcaption>
+            <figcaption>Checking the assembled wheel on the alignment stand.</figcaption>
           </figure>
           <figure>
-            <a href="../assets/portfolio/testing.webp" aria-label="Enlarge image. The first ground test with a driver in the vehicle.">
-              <img src="../assets/portfolio/testing.webp" alt="The first ground test with a driver in the vehicle." loading="lazy">
-            </a>
-            <figcaption>The first ground test with a driver in the vehicle.</figcaption>
+            <video controls playsinline preload="none" poster="../assets/portfolio/rotor-check.webp" aria-label="Wheel well video showing the spinning brake rotor moving side to side relative to the caliper">
+              <source src="../assets/portfolio/rotor-check.mp4" type="video/mp4">
+              <a href="../assets/portfolio/rotor-check.mp4">Watch the rotor check</a>
+            </video>
+            <figcaption>Watch the dark edge of the rotor near the center of the frame. The gap between the rotor and caliper changes as the wheel turns.</figcaption>
           </figure>
         </div>
-      </section>
-      <section class="detail">
-        <h2>Testing the vehicle</h2>
-        <p>We tested the unloaded motor, ran a drop test, and drove the car in Cornell’s B Lot before competition.</p>
+        <p>We suspected uneven preload across the rotor bolts contributed to the wobble. We switched to a torque wrench and tightened each bolt to the same setting to make the clamping force more consistent.</p>
+        <h3>Aligning the motor and driveshaft</h3>
+        <p>The motor responded inconsistently when we applied throttle. I traced the alignment problem through the motor mount and the driveshaft assembly in the wheel well. We added locating features to the motor mount so the motor and driveshaft axes would line up consistently each time we installed the motor.</p>
+        <div class="figures">
+          <figure>
+            <a href="../assets/portfolio/motor-mount.webp" aria-label="Enlarge the motor mounting hardware">
+              <img src="../assets/portfolio/motor-mount.webp" alt="Mounting plates and connecting rods inside the chassis beside the wheel well." loading="lazy">
+            </a>
+            <figcaption>Motor mounting hardware during drivetrain integration.</figcaption>
+          </figure>
+          <figure>
+            <video controls playsinline preload="none" poster="../assets/portfolio/test-drive.webp" aria-label="UC-26 driving with the front suspension exposed">
+              <source src="../assets/portfolio/test-drive.mp4" type="video/mp4">
+              <a href="../assets/portfolio/test-drive.mp4">Watch the test drive</a>
+            </video>
+            <figcaption>UC-26 on a test drive before competition.</figcaption>
+          </figure>
+        </div>
+        <p>Before competition, we also tested the unloaded motor, ran a drop test, and drove the car in Cornell’s B Lot.</p>
       </section>
       <section class="detail" id="competition">
         <h2>Shell Eco-marathon results</h2>
+        <div class="figures">
+          <figure>
+            <a href="../assets/portfolio/competition.webp" aria-label="Enlarge the competition photo">
+              <img src="../assets/portfolio/competition.webp" alt="UC-26 outside the garages at Indianapolis Motor Speedway." loading="lazy">
+            </a>
+            <figcaption>UC-26 at Indianapolis Motor Speedway.</figcaption>
+          </figure>
+        </div>
         <p>UC-26 finished sixth in the Urban Concept battery-electric class at Shell Eco-marathon Americas. On our sixth attempt, we recorded our best run at 36.98 mi/kWh. That gave us about 84% more distance per kilowatt-hour than UC-25.</p>
         <dl class="stats">
           <div><dt>UC-25 best run</dt><dd>20.05 mi/kWh</dd></div>
